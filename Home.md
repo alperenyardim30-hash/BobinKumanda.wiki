@@ -2,7 +2,9 @@
 
 # Bobin Kumanda wiki'sine hoş geldiniz
 
-Bobin Kumanda, elektrik kumanda devrelerini çizip gerçek bir devre gibi çalıştıran özgür (GPL-3.0) bir eğitim programıdır. Meslek liselerinin elektrik-elektronik bölümleri ve üniversiteler için hazırlanmıştır; EKTS'den esinlenerek sıfırdan yazılmıştır.
+Bobin Kumanda, elektrik kumanda devrelerini çizip gerçek bir devre gibi çalıştıran özgür (GPL-3.0) bir eğitim programıdır. Meslek liselerinin elektrik-elektronik bölümleri ve üniversiteler için hazırlanmıştır; EKTS'den esinlenerek sıfırdan yazılmıştır. **Bahadır Değirmenci** ve **Alperen Yardım** tarafından yapılmıştır.
+
+**[⬇ Son sürümü indir](https://github.com/alperenyardim30-hash/BobinKumanda/releases/latest)**: kurulum dosyası ya da taşınabilir zip, 64/32 bit, internetsiz kurulur.
 
 ## Buradan başlayın
 
@@ -17,7 +19,7 @@ Bobin Kumanda, elektrik kumanda devrelerini çizip gerçek bir devre gibi çalı
 
 ## Ayrıntılı belgeler
 
-Depodaki [docs](https://github.com/alperenyardim30-hash/BobinKumanda/tree/main/docs) klasöründe kullanım kılavuzu, [eleman listesi](https://github.com/alperenyardim30-hash/BobinKumanda/blob/main/docs/tr/elemanlar.md), dosya biçimleri ve geliştirici rehberi var. Programın içindeki yardım sayfası <kbd>F1</kbd> ile açılır.
+[Belgeler sitesinde](https://alperenyardim30-hash.github.io/BobinKumanda/) ve depodaki [docs](https://github.com/alperenyardim30-hash/BobinKumanda/tree/main/docs) klasöründe kullanım kılavuzu, [eleman listesi](https://github.com/alperenyardim30-hash/BobinKumanda/blob/main/docs/tr/elemanlar.md), dosya biçimleri ve geliştirici rehberi var. Programın içindeki yardım sayfası <kbd>F1</kbd> ile açılır.
 
 ![Simülasyon](https://raw.githubusercontent.com/alperenyardim30-hash/BobinKumanda/main/docs/images/simulasyon.png)
 
